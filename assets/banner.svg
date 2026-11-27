@@ -1,16 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Maciej Klawikowski — AI-First Product Builder &amp; Web Developer">
   <defs>
     <radialGradient id="ambient" cx="22%" cy="0%" r="70%">
-      <stop offset="0%" stop-color="#ff551a" stop-opacity="0.16" />
+      <stop offset="0%" stop-color="#ff551a" stop-opacity="0.17" />
       <stop offset="65%" stop-color="#0b0a09" stop-opacity="0" />
     </radialGradient>
     <clipPath id="frameClip">
       <rect x="0" y="0" width="1200" height="340" rx="14" />
     </clipPath>
+    <style>
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      .live-dot { animation: pulse 2.4s ease-in-out infinite; }
+    </style>
   </defs>
 
   <g clip-path="url(#frameClip)">
-    <!-- Warm Obsidian canvas -->
     <rect width="1200" height="340" fill="#0b0a09" />
     <rect width="1200" height="340" fill="url(#ambient)" />
     <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="13.5" fill="none" stroke="#f4efea" stroke-opacity="0.12" stroke-width="1.5" />
@@ -18,6 +23,7 @@
     <!-- Top meta bar -->
     <text x="48" y="48" fill="#ff551a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700">&gt;_</text>
     <text x="72" y="48" fill="#a69d95" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="0.06em">klawikowski.vercel.app // DEVELOPER PROFILE</text>
+    <rect class="cursor" x="458" y="36" width="8" height="14" rx="1" fill="#ff551a" />
     <text x="1152" y="48" text-anchor="end" fill="#746b63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="0.08em">TRI-CITY, PL · PL / EN (C1)</text>
     <line x1="48" y1="68" x2="1152" y2="68" stroke="#f4efea" stroke-opacity="0.08" stroke-width="1" />
 
@@ -28,7 +34,7 @@
     <text x="48" y="232" fill="#ff551a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="600">AI-First Product Builder · Web Developer · CS &amp; Econometrics (UG)</text>
     <text x="48" y="262" fill="#a69d95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Turning analytical planning &amp; UX into shipped web apps, AI/OCR tools, and platforms.</text>
 
-    <!-- Bottom quick chips -->
+    <!-- Bottom chips -->
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">
       <rect x="48" y="282" width="152" height="30" rx="5" fill="#ff551a" />
       <text x="124" y="302" text-anchor="middle" fill="#120804">INTERACTIVE CV ↗</text>
@@ -39,8 +45,9 @@
       <rect x="356" y="282" width="128" height="30" rx="5" fill="#161311" stroke="#f4efea" stroke-opacity="0.16" />
       <text x="420" y="302" text-anchor="middle" fill="#e5b985">6 PRODUCTS</text>
 
-      <rect x="496" y="282" width="126" height="30" rx="5" fill="#161311" stroke="#f4efea" stroke-opacity="0.16" />
-      <text x="559" y="302" text-anchor="middle" fill="#a69d95">OPEN TO WORK</text>
+      <rect x="496" y="282" width="142" height="30" rx="5" fill="#161311" stroke="#f4efea" stroke-opacity="0.16" />
+      <circle class="live-dot" cx="514" cy="297" r="4" fill="#ff551a" />
+      <text x="576" y="302" text-anchor="middle" fill="#f4efea">OPEN TO WORK</text>
     </g>
 
     <!-- Right column: Focus Breakdown Card -->
@@ -48,7 +55,6 @@
     <text x="760" y="122" fill="#a69d95" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.1em">FOCUS BREAKDOWN</text>
     <text x="1128" y="122" text-anchor="end" fill="#ff551a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">@Macioook</text>
 
-    <!-- Segmented bar (368px total width) -->
     <g>
       <rect x="760" y="138" width="144" height="10" rx="5" fill="#ff551a" />
       <rect x="908" y="138" width="88" height="10" rx="4" fill="#e5b985" />
@@ -56,7 +62,6 @@
       <rect x="1074" y="138" width="54" height="10" rx="5" fill="#8c8279" />
     </g>
 
-    <!-- Legend rows -->
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
       <circle cx="766" cy="176" r="4.5" fill="#ff551a" />
       <text x="780" y="180" fill="#f4efea">Web Apps, AI &amp; EdTech</text>
