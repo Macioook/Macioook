@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://klawikowski.dev"><img src="https://img.shields.io/badge/PORTFOLIO-klawikowski.dev-FF551A?style=for-the-badge&labelColor=141210&logo=vercel&logoColor=F4EFEA" alt="Interactive CV" /></a>&nbsp;
   <a href="https://lapka.edu.pl"><img src="https://img.shields.io/badge/LIVE_APP-lapka.edu.pl-E5B985?style=for-the-badge&labelColor=141210&logo=astro&logoColor=F4EFEA" alt="Łapka Edu" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/maciej-klawikowski-946052302/"><img src="https://img.shields.io/badge/LINKEDIN-Maciej_Klawikowski-24201C?style=for-the-badge&labelColor=141210&logo=linkedin&logoColor=E5B985" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/maciej-klawikowski/"><img src="https://img.shields.io/badge/LINKEDIN-Maciej_Klawikowski-24201C?style=for-the-badge&labelColor=141210&logo=linkedin&logoColor=E5B985" alt="LinkedIn" /></a>&nbsp;
   <a href="https://klawikowski.dev/cv/Maciej_Klawikowski_CV_PL.pdf"><img src="https://img.shields.io/badge/CV_PDF-PL_↓-24201C?style=for-the-badge&labelColor=141210" alt="CV PDF PL" /></a>&nbsp;
   <a href="https://klawikowski.dev/cv/Maciej_Klawikowski_CV_EN.pdf"><img src="https://img.shields.io/badge/CV_PDF-EN_↓-24201C?style=for-the-badge&labelColor=141210" alt="CV PDF EN" /></a>&nbsp;
   <a href="mailto:maciej.klaw@outlook.com"><img src="https://img.shields.io/badge/EMAIL-maciej.klaw@outlook.com-24201C?style=for-the-badge&labelColor=141210&logo=maildotru&logoColor=FF551A" alt="Email" /></a>
@@ -62,6 +62,6 @@ I combine analytical thinking, modular system & UX planning, and **AI-first deve
 
 <p align="center">
   <a href="https://klawikowski.dev"><strong>klawikowski.dev</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/maciej-klawikowski-946052302/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/maciej-klawikowski/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
   <a href="mailto:maciej.klaw@outlook.com"><strong>maciej.klaw@outlook.com</strong></a>
 </p>
