@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Maciej Klawikowski — AI-First Product Builder &amp; Web Developer">
   <defs>
     <radialGradient id="ambient" cx="22%" cy="0%" r="70%">
-      <stop offset="0%" stop-color="#ff551a" stop-opacity="0.17" />
-      <stop offset="65%" stop-color="#0b0a09" stop-opacity="0" />
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.17" />
+      <stop offset="65%" stop-color="#0b0c0e" stop-opacity="0" />
     </radialGradient>
     <clipPath id="frameClip">
       <rect x="0" y="0" width="1200" height="340" rx="14" />
@@ -16,71 +16,71 @@
   </defs>
 
   <g clip-path="url(#frameClip)">
-    <rect width="1200" height="340" fill="#0b0a09" />
+    <rect width="1200" height="340" fill="#0b0c0e" />
     <rect width="1200" height="340" fill="url(#ambient)" />
-    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="13.5" fill="none" stroke="#f4efea" stroke-opacity="0.12" stroke-width="1.5" />
+    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="13.5" fill="none" stroke="#eef1f6" stroke-opacity="0.12" stroke-width="1.5" />
 
     <!-- Top meta bar -->
-    <text x="48" y="48" fill="#ff551a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700">&gt;_</text>
-    <text x="72" y="48" fill="#a69d95" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="0.06em">klawikowski.dev // DEVELOPER PROFILE</text>
-    <rect class="cursor" x="396" y="36" width="8" height="14" rx="1" fill="#ff551a" />
-    <text x="1152" y="48" text-anchor="end" fill="#746b63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="0.08em">TRI-CITY, PL · PL / EN (C1)</text>
-    <line x1="48" y1="68" x2="1152" y2="68" stroke="#f4efea" stroke-opacity="0.08" stroke-width="1" />
+    <text x="48" y="48" fill="#22c55e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700">&gt;_</text>
+    <text x="72" y="48" fill="#98a2b3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="0.06em">klawikowski.dev // DEVELOPER PROFILE</text>
+    <rect class="cursor" x="396" y="36" width="8" height="14" rx="1" fill="#22c55e" />
+    <text x="1152" y="48" text-anchor="end" fill="#667085" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="0.08em">TRI-CITY, PL · PL / EN (C1)</text>
+    <line x1="48" y1="68" x2="1152" y2="68" stroke="#eef1f6" stroke-opacity="0.08" stroke-width="1" />
 
     <!-- Left column: Identity -->
-    <text x="48" y="138" fill="#f4efea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.5">MACIEJ</text>
-    <text x="48" y="194" fill="#f4efea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.5">KLAWIKOWSKI<tspan fill="#ff551a">.</tspan></text>
+    <text x="48" y="138" fill="#eef1f6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.5">MACIEJ</text>
+    <text x="48" y="194" fill="#eef1f6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.5">KLAWIKOWSKI<tspan fill="#22c55e">.</tspan></text>
 
-    <text x="48" y="232" fill="#ff551a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="600">AI-First Product Builder · Web Developer · CS &amp; Econometrics (UG)</text>
-    <text x="48" y="262" fill="#a69d95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Turning analytical planning &amp; UX into shipped web apps, AI/OCR tools, and platforms.</text>
+    <text x="48" y="232" fill="#22c55e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="600">AI-First Product Builder · Web Developer · CS &amp; Econometrics (UG)</text>
+    <text x="48" y="262" fill="#98a2b3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Turning analytical planning &amp; UX into shipped web apps, AI/OCR tools, and platforms.</text>
 
     <!-- Bottom chips -->
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">
-      <rect x="48" y="282" width="152" height="30" rx="5" fill="#ff551a" />
-      <text x="124" y="302" text-anchor="middle" fill="#120804">INTERACTIVE CV ↗</text>
+      <rect x="48" y="282" width="152" height="30" rx="5" fill="#22c55e" />
+      <text x="124" y="302" text-anchor="middle" fill="#05130a">INTERACTIVE CV ↗</text>
 
-      <rect x="212" y="282" width="132" height="30" rx="5" fill="#161311" stroke="#f4efea" stroke-opacity="0.16" />
-      <text x="278" y="302" text-anchor="middle" fill="#f4efea">lapka.edu.pl</text>
+      <rect x="212" y="282" width="132" height="30" rx="5" fill="#121419" stroke="#eef1f6" stroke-opacity="0.16" />
+      <text x="278" y="302" text-anchor="middle" fill="#eef1f6">lapka.edu.pl</text>
 
-      <rect x="356" y="282" width="128" height="30" rx="5" fill="#161311" stroke="#f4efea" stroke-opacity="0.16" />
-      <text x="420" y="302" text-anchor="middle" fill="#e5b985">6 PRODUCTS</text>
+      <rect x="356" y="282" width="128" height="30" rx="5" fill="#121419" stroke="#eef1f6" stroke-opacity="0.16" />
+      <text x="420" y="302" text-anchor="middle" fill="#38bdf8">6 PRODUCTS</text>
 
-      <rect x="496" y="282" width="142" height="30" rx="5" fill="#161311" stroke="#f4efea" stroke-opacity="0.16" />
-      <circle class="live-dot" cx="514" cy="297" r="4" fill="#ff551a" />
-      <text x="576" y="302" text-anchor="middle" fill="#f4efea">OPEN TO WORK</text>
+      <rect x="496" y="282" width="142" height="30" rx="5" fill="#121419" stroke="#eef1f6" stroke-opacity="0.16" />
+      <circle class="live-dot" cx="514" cy="297" r="4" fill="#22c55e" />
+      <text x="576" y="302" text-anchor="middle" fill="#eef1f6">OPEN TO WORK</text>
     </g>
 
     <!-- Right column: Focus Breakdown Card -->
-    <rect x="736" y="92" width="416" height="220" rx="10" fill="#141210" stroke="#f4efea" stroke-opacity="0.11" />
-    <text x="760" y="122" fill="#a69d95" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.1em">FOCUS BREAKDOWN</text>
-    <text x="1128" y="122" text-anchor="end" fill="#ff551a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">@Macioook</text>
+    <rect x="736" y="92" width="416" height="220" rx="10" fill="#121419" stroke="#eef1f6" stroke-opacity="0.11" />
+    <text x="760" y="122" fill="#98a2b3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.1em">FOCUS BREAKDOWN</text>
+    <text x="1128" y="122" text-anchor="end" fill="#22c55e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">@Macioook</text>
 
     <g>
-      <rect x="760" y="138" width="144" height="10" rx="5" fill="#ff551a" />
-      <rect x="908" y="138" width="88" height="10" rx="4" fill="#e5b985" />
+      <rect x="760" y="138" width="144" height="10" rx="5" fill="#22c55e" />
+      <rect x="908" y="138" width="88" height="10" rx="4" fill="#38bdf8" />
       <rect x="1000" y="138" width="70" height="10" rx="4" fill="#f59e0b" />
-      <rect x="1074" y="138" width="54" height="10" rx="5" fill="#8c8279" />
+      <rect x="1074" y="138" width="54" height="10" rx="5" fill="#94a3b8" />
     </g>
 
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
-      <circle cx="766" cy="176" r="4.5" fill="#ff551a" />
-      <text x="780" y="180" fill="#f4efea">Web Apps, AI &amp; EdTech</text>
-      <text x="1128" y="180" text-anchor="end" fill="#746b63">40%</text>
+      <circle cx="766" cy="176" r="4.5" fill="#22c55e" />
+      <text x="780" y="180" fill="#eef1f6">Web Apps, AI &amp; EdTech</text>
+      <text x="1128" y="180" text-anchor="end" fill="#667085">40%</text>
 
-      <circle cx="766" cy="204" r="4.5" fill="#e5b985" />
-      <text x="780" y="208" fill="#f4efea">Analysis, Planning &amp; UX</text>
-      <text x="1128" y="208" text-anchor="end" fill="#746b63">25%</text>
+      <circle cx="766" cy="204" r="4.5" fill="#38bdf8" />
+      <text x="780" y="208" fill="#eef1f6">Analysis, Planning &amp; UX</text>
+      <text x="1128" y="208" text-anchor="end" fill="#667085">25%</text>
 
       <circle cx="766" cy="232" r="4.5" fill="#f59e0b" />
-      <text x="780" y="236" fill="#f4efea">OCR/ML, PWA &amp; Shipping</text>
-      <text x="1128" y="236" text-anchor="end" fill="#746b63">20%</text>
+      <text x="780" y="236" fill="#eef1f6">OCR/ML, PWA &amp; Shipping</text>
+      <text x="1128" y="236" text-anchor="end" fill="#667085">20%</text>
 
-      <circle cx="766" cy="260" r="4.5" fill="#8c8279" />
-      <text x="780" y="264" fill="#f4efea">GameDev &amp; Prototypes</text>
-      <text x="1128" y="264" text-anchor="end" fill="#746b63">15%</text>
+      <circle cx="766" cy="260" r="4.5" fill="#94a3b8" />
+      <text x="780" y="264" fill="#eef1f6">GameDev &amp; Prototypes</text>
+      <text x="1128" y="264" text-anchor="end" fill="#667085">15%</text>
     </g>
 
-    <line x1="760" y1="280" x2="1128" y2="280" stroke="#f4efea" stroke-opacity="0.08" />
-    <text x="760" y="300" fill="#a69d95" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">300+ lessons · ONNX WASM · FastAPI · Three.js</text>
+    <line x1="760" y1="280" x2="1128" y2="280" stroke="#eef1f6" stroke-opacity="0.08" />
+    <text x="760" y="300" fill="#98a2b3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">300+ lessons · ONNX WASM · FastAPI · Three.js</text>
   </g>
 </svg>

@@ -12,37 +12,37 @@
     </style>
   </defs>
 
-  <rect width="1200" height="132" rx="12" fill="#0b0a09" />
-  <rect x="0.75" y="0.75" width="1198.5" height="130.5" rx="11.5" fill="none" stroke="#f4efea" stroke-opacity="0.1" stroke-width="1.2" />
+  <rect width="1200" height="132" rx="12" fill="#0b0c0e" />
+  <rect x="0.75" y="0.75" width="1198.5" height="130.5" rx="11.5" fill="none" stroke="#eef1f6" stroke-opacity="0.1" stroke-width="1.2" />
 
   <!-- Animated pipeline connectors -->
-  <g stroke="#ff551a" stroke-opacity="0.75" stroke-width="1.8" class="flow-line">
+  <g stroke="#22c55e" stroke-opacity="0.75" stroke-width="1.8" class="flow-line">
     <line x1="286" y1="66" x2="314" y2="66" />
     <line x1="586" y1="66" x2="614" y2="66" />
     <line x1="886" y1="66" x2="914" y2="66" />
   </g>
 
   <!-- Step 01 -->
-  <rect x="20" y="18" width="266" height="96" rx="8" fill="#141210" stroke="#f4efea" stroke-opacity="0.1" />
-  <text x="38" y="42" fill="#ff551a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.08em">01 // ANALYSIS &amp; SPEC</text>
-  <text x="38" y="66" fill="#f4efea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">System &amp; Data Architecture</text>
-  <text x="38" y="92" fill="#a69d95" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Requirements · Scope · Flows</text>
+  <rect x="20" y="18" width="266" height="96" rx="8" fill="#121419" stroke="#eef1f6" stroke-opacity="0.1" />
+  <text x="38" y="42" fill="#22c55e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.08em">01 // ANALYSIS &amp; SPEC</text>
+  <text x="38" y="66" fill="#eef1f6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">System &amp; Data Architecture</text>
+  <text x="38" y="92" fill="#98a2b3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Requirements · Scope · Flows</text>
 
   <!-- Step 02 -->
-  <rect x="314" y="18" width="272" height="96" rx="8" fill="#141210" stroke="#f4efea" stroke-opacity="0.1" />
-  <text x="332" y="42" fill="#e5b985" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.08em">02 // UX &amp; INTERFACE</text>
-  <text x="332" y="66" fill="#f4efea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">Mobile-First &amp; Clarity</text>
-  <text x="332" y="92" fill="#a69d95" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Hierarchy · 360px+ · Panels</text>
+  <rect x="314" y="18" width="272" height="96" rx="8" fill="#121419" stroke="#eef1f6" stroke-opacity="0.1" />
+  <text x="332" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.08em">02 // UX &amp; INTERFACE</text>
+  <text x="332" y="66" fill="#eef1f6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">Mobile-First &amp; Clarity</text>
+  <text x="332" y="92" fill="#98a2b3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Hierarchy · 360px+ · Panels</text>
 
   <!-- Step 03 -->
-  <rect x="614" y="18" width="272" height="96" rx="8" fill="#141210" stroke="#ff551a" stroke-opacity="0.38" />
-  <text x="632" y="42" fill="#ff551a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.08em">03 // AI-FIRST BUILD</text>
-  <text x="632" y="66" fill="#f4efea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">Agentic Fast Iteration</text>
-  <text x="632" y="92" fill="#a69d95" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Antigravity · APIs · Review</text>
+  <rect x="614" y="18" width="272" height="96" rx="8" fill="#121419" stroke="#22c55e" stroke-opacity="0.4" />
+  <text x="632" y="42" fill="#22c55e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.08em">03 // AI-FIRST BUILD</text>
+  <text x="632" y="66" fill="#eef1f6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">Agentic Fast Iteration</text>
+  <text x="632" y="92" fill="#98a2b3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Antigravity · APIs · Review</text>
 
   <!-- Step 04 -->
-  <rect x="914" y="18" width="266" height="96" rx="8" fill="#141210" stroke="#f4efea" stroke-opacity="0.1" />
+  <rect x="914" y="18" width="266" height="96" rx="8" fill="#121419" stroke="#eef1f6" stroke-opacity="0.1" />
   <text x="932" y="42" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.08em">04 // QA &amp; PRODUCTION</text>
-  <text x="932" y="66" fill="#f4efea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">Ship, Measure &amp; Iterate</text>
-  <text x="932" y="92" fill="#a69d95" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Vercel · DNS · Tests · Umami</text>
+  <text x="932" y="66" fill="#eef1f6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">Ship, Measure &amp; Iterate</text>
+  <text x="932" y="92" fill="#98a2b3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Vercel · DNS · Tests · Umami</text>
 </svg>
